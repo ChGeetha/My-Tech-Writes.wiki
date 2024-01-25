@@ -22,68 +22,69 @@ substance.
 * Any material which can create any hazard or nuisance to the Bank or to any 
 of its customers.
 
- In the event the Bank suspects the deposit of any illegal/ contraband or hazardous substance by the Customer in the 
-Locker, the Bank shall have the right to take such appropriate action against the Customer including opening of the Locker 
-subject to compliance of legal formalities.
+ If the Bank suspects the deposit of any illegal/ contraband or hazardous substance by the Customer in the 
+Locker, the Bank shall have the right to take appropriate action against the Customer as per the law.
 
 ## Mode of Operation
 
 Lockers can be operated individually or jointly.
-The Locker holder is permitted to add or delete names from the list of persons who can operate the Locker or have access to it.
+
+The Locker holder is permitted to add or delete names from the list of persons who can operate the locker or have access to it.
 
 ### Power of Attorney or a Mandate
 
-* Where a hirer is desirous of operating Locker through duly authorized agent then access 
+* When a hirer is desirous of operating Locker through duly authorized agent, access 
 to the hirer's Agent or Attorney is allowed only against a Power of Attorney duly executed before Notary Public / Executive
 Magistrate. 
+
 * Power of Attorney holder can operate the locker but cannot surrender it. 
 
-## Steps to Avail Locker facility
+## Steps to avail locker facility
 
-* Customers willing to Avail Locker facility need to meet the concerned officer. 
-* They have to sign on the Locker Agreement and Safe deposit Locker Register. 
+* Customers willing to avail locker facility need to meet the concerned officer. 
+* Hirer/s have to sign the duly stamped locker agreement and locker register in the presence of officer concerned.
 * Two Photographs, Identity proof and Address proof of the persons willing to operate the locker need to be submitted.
-* Upon Paying the prescribed amount Locker Key will be given to the Hirer/s.
+* Upon Paying the prescribed amount locker key will be given to the Hirer/s.
 
 ## Locker Access
 
-* On a working day of the Bank during the specific time notified from time to time 
-by the Bank for locker operation.
+* On a working day of the Bank during the specific time notified by the Bank for locker operation.
 
 * Customer needs to enter the details of operation in the Bank’s records in 
-the form and manner as stipulated by the Bank and sign the Safe Deposit Locker Access Register which shall be verified by the Bank 
+the form and manner as stipulated by the Bank.
+
+* Then sign the locker access register which shall be verified by the Bank 
 for having access to the locker.
 
-* Needs to provide identity proof, if demanded by the Bank.
+* Hirer/s needs to provide identity proof, if demanded by the Bank.
 
 ## Locker Key
 
-keep the key, password or any other identification mechanism provided by the 
-Bank for opening of the Locker in a place of safety.
+Hirer/s need to keep the key, password or any other identification mechanism provided by the 
+Bank for opening of the locker safely.
 
-It needs to be carried every time to Bank for operating Locker otherwise access is denied.
+It needs to be carried every time to Bank for operating locker otherwise access to locker is denied.
 
 ## Loss of Key
 
-Inform the Bank in case of loss of the key or a password  for the operation of the Locker.
+Inform the Bank in case of loss of the locker key or password.
 
-The letter advising loss of keys should be signed by all the hirers and the hirers have to bear the cost of making a new key.
+For the new key, the letter advising loss of keys should be signed by all the hirer/s and the hirer/s have to bear the cost of making a new key.
 
 ## Fee and Charges
 
-Locker Rent depends on the size of the Locker. More Rent is charged for the big size lockers.
+Locker Rent charged depends on the size of the Locker.
 
-Locker rent will be payable in advance up to 31st March of financial year in which the 
-Agreement is executed, on pro-rata basis including month of hiring, together with 12
-month's rent of the following year or as per the particular Bank's guidelines.
+locker rent will be recovered every year. Locker rent will be payable in advance up to 31st March of financial year in which the 
+Agreement is executed.
 
-After that, locker rent will be recovered every year.
+It is charged on pro-rata basis including month of hiring or as per the particular Bank's guidelines.
 
 A one-time Registration Rent shall also be charged on the Day of Locker Agreement.
 
 ## Locker Surrender 
 
-In the event of surrender of a locker by a customer, he/she shall be charged rent up to 
+In the event of surrender of a locker by a customer, Hirer/s shall be charged rent up to 
 the month in which locker is surrendered.
 * Advance rent, if any collected, for the 
 remaining period shall be refunded.
@@ -91,24 +92,28 @@ remaining period shall be refunded.
 
 ## Breaking open of the Locker
 
-The Bank shall have a right to break open the Locker and deal with its contents
+The Bank shall have a right to break open the Locker and deal with its contents if
 
-* In the event Termination Notice served to the Customer and the Customer does not surrender and vacate the Locker after 
+* The Termination Notice served to the Customer and the Customer does not surrender or vacate the Locker after 
 the end of the notice period stipulated under the Termination Notice. 
-* The Rent remains unpaid for 1 to 3 (three) consecutive years as per the particular Bank's rules
+* The Rent remains unpaid for 3 to 5 (five) consecutive years as per the particular Bank's rules.
 * The Locker remains inoperative (irrespective of whether Rent is paid or not) for a 
-period of 3 (three) to 7 (seven) years or more as per the particular Bank's guidelines and the Customer cannot be located by the Bank.
+period of 3 (three) to 7 (seven) years or more as per the particular Bank's guidelines.
 
 ## Shifting of Branch Premises
 
-In the event of shifting of branch of the Bank on account or any reason including merger 
+* In the event of shifting of branch of the Bank for any reason including merger 
 or closure of branch where the locker is located, warranting physical relocation of the 
-lockers, the Bank will give prior notice to customers at least two 
-months in advance or as per the particular Bank's rules along with options for them to change or close the locker. 
+lockers, a prior notice is given to customers at least three
+months in advance or as per the particular Bank's rules.
+
+* Hirer/s are given a choice to change or close the locker. 
 
 ## Nomination
 
-Nomination facility is available on Safe deposit Lockers held by Individuals that enables hassle free release of the locker contents to the nominee(s) of the hirer(s) in case of any unforeseen event.
+Nomination facility is available on the lockers held by Individuals.
+
+It enables hassle free release of the locker contents to the nominee(s) of the hirer(s) in case of any unforeseen event.
 
 
 
