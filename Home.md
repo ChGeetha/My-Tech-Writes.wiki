@@ -78,7 +78,7 @@ Locker Rent depends on the size of the Locker. More Rent is charged for the big 
 
 Locker rent will be payable in advance up to 31st March of financial year in which the 
 Agreement is executed, on pro-rata basis including month of hiring, together with 12
-month's rent of the following year. 
+month's rent of the following year or as per the particular Bank's guidelines.
 
 After that, locker rent will be recovered every year.
 
@@ -87,7 +87,8 @@ A one-time Registration Rent shall also be charged on the Day of Locker Agreemen
 ## Locker Surrender 
 
 In the event of surrender of a locker by a customer, he/she shall be charged rent up to 
-the month in which locker is surrendered and advance rent, if any collected, for the 
+the month in which locker is surrendered.
+* Advance rent, if any collected, for the 
 remaining period shall be refunded.
 
 
@@ -97,9 +98,9 @@ The Bank shall have a right to break open the Locker and deal with its contents
 
 * In the event Termination Notice served to the Customer and the Customer does not surrender and vacate the Locker after 
 the end of the notice period stipulated under the Termination Notice. 
-* The Rent remains unpaid for 3 (three) consecutive years and
+* The Rent remains unpaid for 1 to 3 (three) consecutive years as per the particular Bank's rules
 * The Locker remains inoperative (irrespective of whether Rent is paid or not) for a 
-period of 7 (seven) years or more and the Customer cannot be located by the Bank.
+period of 3 (three) to 7 (seven) years or more as per the particular Bank's guidelines and the Customer cannot be located by the Bank.
 
 ## Shifting of Branch Premises
 
