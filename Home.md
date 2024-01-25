@@ -17,6 +17,18 @@ Customer can be an individual or a firm or a HUF or a Limited Company.
 
 Valuables like jewelry and documents can be stored. It is illegitimate to store any cash or currency.
 
+### What Cannot be stored
+
+* Arms, weapons, explosives, drugs.
+* Any perishable material and/ or radioactive material and/ or any illegal 
+substance.
+* Any material which can create any hazard or nuisance to the Bank or to any 
+of its customers.
+
+ In the event the Bank suspects the deposit of any illegal/ contraband or hazardous substance by the Customer in the 
+Locker, the Bank shall have the right to take such appropriate action against the Customer including opening of the Locker 
+subject to compliance of legal formalities.
+
 ## Mode of Operation
 
 Lockers can be operated individually or jointly.
@@ -88,6 +100,13 @@ the end of the notice period stipulated under the Termination Notice.
 * The Rent remains unpaid for 3 (three) consecutive years and
 * The Locker remains inoperative (irrespective of whether Rent is paid or not) for a 
 period of 7 (seven) years or more and the Customer cannot be located by the Bank.
+
+## Shifting of Branch Premises
+
+In the event of shifting of branch of the Bank on account or any reason including merger 
+or closure of branch where the locker is located, warranting physical relocation of the 
+lockers, the Bank will give prior notice to customers at least two 
+months in advance along with options for them to change or close the locker. 
 
 ## Nomination
 
