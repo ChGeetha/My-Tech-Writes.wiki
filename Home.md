@@ -81,7 +81,7 @@ remaining period shall be refunded.
 
 ## Breaking open of the Locker
 
-### The Bank shall have a right to break open the Locker and deal with its contents
+The Bank shall have a right to break open the Locker and deal with its contents
 
 * In the event Termination Notice served to the Customer and the Customer does not surrender and vacate the Locker after 
 the end of the notice period stipulated under the Termination Notice. 
