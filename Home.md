@@ -1,15 +1,12 @@
 # Hiring a Locker in a Bank: A Quick Start Guide
 
-## **Concepts**: 
-
 ## What is a Locker
 
-**Locker** or a **Safe deposit locker** is a service provided by Bank to its customers to store their valuables Safely.
+**Locker** or a **Safe deposit locker** is a service provided by a Bank to its customers to store their valuables safely.
 
 ## Eligibility 
 
-All customers having **CASA** relationship with the bank are eligible for availing the Safe Deposit Locker subject to availability.
-(**CASA** is Current Account and Saving Account)
+All customers having **CASA** (**CASA** is Current Account and Saving Account) relationship with the bank are eligible for availing the Safe Deposit Locker subject to availability.
 
 Customer can be an individual or a firm or a HUF or a Limited Company. 
 
@@ -107,7 +104,7 @@ period of 3 (three) to 7 (seven) years or more as per the particular Bank's guid
 In the event of shifting of branch of the Bank on account or any reason including merger 
 or closure of branch where the locker is located, warranting physical relocation of the 
 lockers, the Bank will give prior notice to customers at least two 
-months in advance along with options for them to change or close the locker. 
+months in advance or as per the particular Bank's rules along with options for them to change or close the locker. 
 
 ## Nomination
 
