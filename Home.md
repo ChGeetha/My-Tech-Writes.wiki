@@ -1,6 +1,8 @@
-# A Quick guide to Hiring a Locker in a Bank
+# Hiring a Locker in a Bank: A Quick Start Guide
 
-## Concept: What is a Locker
+## **Concepts**: 
+
+## What is a Locker
 
 **Locker** or a **Safe deposit locker** is a service provided by Bank to its customers to store their valuables Safely.
 
