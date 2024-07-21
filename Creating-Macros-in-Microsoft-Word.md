@@ -1,5 +1,8 @@
 # Creating Macros in Microsoft Word
 
+
+In the Microsoft Word if you must do the same action repeatedly, instead of typing the same set of instructions every time, you can create a predefined set of commands or shortcuts.
+
 In this topic, you will learn how to create a Macro in Microsoft Word. 
 
 Here are the features this guide is going to cover:
@@ -14,12 +17,7 @@ Here are the features this guide is going to cover:
 Before beginning, make sure Microsoft Word application is set up on your computer.
 
 
-## What is a Macro
-
-   * In the Microsoft Word if you must do the same action repeatedly, instead of typing the same set of instructions every time, you can create a predefined set of commands or shortcuts.
-   * Macros are a series of predefined commands that help the users to quickly finish their task.
-
-## Ways to create a Macro 
+ ## Ways to create a Macro 
 
    Macros can be created by two ways.
 
@@ -27,6 +25,8 @@ Before beginning, make sure Microsoft Word application is set up on your compute
    * By recording a Macro.
 
 ## Recording a Macro
+
+Macros are a series of predefined commands that help the users to quickly finish their task.
 
 1. Open Word.
 2. In the Tool bar, go to "View" option.
