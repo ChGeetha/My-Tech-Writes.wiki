@@ -1,7 +1,5 @@
 # Hiring a Locker in a Bank: A Quick Start Guide
 
-## What is a Locker
-
 **Locker** or a **Safe deposit locker** is a service provided by a Bank to its customers to store their valuables safely.
 
 ## Eligibility 
@@ -16,14 +14,16 @@ Valuables like jewelry and documents can be stored. It is illegitimate to store 
 
 ### What Cannot be stored
 
+If the Bank suspects the deposit of any illegal/ contraband or hazardous substance by the Customer in the 
+Locker, the Bank shall have the right to take appropriate action against the Customer as per the law. 
+The substances that cannot be stored are
+
 * Arms, weapons, explosives, drugs.
 * Any perishable material and/ or radioactive material and/ or any illegal 
 substance.
 * Any material which can create any hazard or nuisance to the Bank or to any 
 of its customers.
-
- If the Bank suspects the deposit of any illegal/ contraband or hazardous substance by the Customer in the 
-Locker, the Bank shall have the right to take appropriate action against the Customer as per the law.
+ 
 
 ## Mode of Operation
 
@@ -33,20 +33,23 @@ The Locker holder is permitted to add or delete names from the list of persons w
 
 ### Power of Attorney or a Mandate
 
-* When a hirer is desirous of operating Locker through duly authorized agent, access 
+When a hirer is desirous of operating Locker through duly authorized agent, access 
 to the hirer's Agent or Attorney is allowed only against a Power of Attorney duly executed before Notary Public / Executive
 Magistrate. 
-
-* Power of Attorney holder can operate the locker but cannot surrender it. 
+Power of Attorney holder can operate the locker but cannot surrender it. 
 
 ## Steps to avail locker facility
+Locker can be availed by anyone who has a saving account in the particular branch.
+To avail locker facility:
 
-* Customers willing to avail locker facility need to meet the concerned officer. 
 * Hirer/s have to sign the duly stamped locker agreement and locker register in the presence of officer concerned.
 * Two Photographs, Identity proof and Address proof of the persons willing to operate the locker need to be submitted.
 * Upon Paying the prescribed amount locker key will be given to the Hirer/s.
 
 ## Locker Access
+
+Locker access is given to the customers on completion of Locker agreement.
+Steps to access locker are:
 
 * On a working day of the Bank during the specific time notified by the Bank for locker operation.
 
@@ -85,14 +88,14 @@ A one-time Registration Rent shall also be charged on the Day of Locker Agreemen
 ## Locker Surrender 
 
 In the event of surrender of a locker by a customer, Hirer/s shall be charged rent up to 
-the month in which locker is surrendered.
-* Advance rent, if any collected, for the 
+the month in which locker is surrendered. Advance rent, if any collected, for the 
 remaining period shall be refunded.
 
 
 ## Breaking open of the Locker
 
-The Bank shall have a right to break open the Locker and deal with its contents if
+The Bank shall have a right to break open the Locker and deal with its contents.
+Locker can be broken if:
 
 * The Termination Notice served to the Customer and the Customer does not surrender or vacate the Locker after 
 the end of the notice period stipulated under the Termination Notice. 
@@ -102,7 +105,7 @@ period of 3 (three) to 7 (seven) years or more as per the particular Bank's guid
 
 ## Shifting of Branch Premises
 
-* In the event of shifting of branch of the Bank for any reason including merger 
+In the event of shifting of branch of the Bank for any reason including merger 
 or closure of branch where the locker is located, warranting physical relocation of the 
 lockers, a prior notice is given to customers at least three
 months in advance or as per the particular Bank's rules.
