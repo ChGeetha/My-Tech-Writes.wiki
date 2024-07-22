@@ -16,7 +16,7 @@ Valuables like jewelry and documents can be stored. It is illegitimate to store 
 
 If the Bank suspects the deposit of any illegal/ contraband or hazardous substance by the Customer in the 
 Locker, the Bank shall have the right to take appropriate action against the Customer as per the law. 
-The substances that cannot be stored are
+The items that cannot be stored are
 
 * Arms, weapons, explosives, drugs.
 * Any perishable material and/ or radioactive material and/ or any illegal 
@@ -40,6 +40,7 @@ Power of Attorney holder can operate the locker but cannot surrender it.
 
 ## Steps to avail locker facility
 Locker can be availed by anyone who has a saving account in the particular branch.
+
 To avail locker facility:
 
 * Hirer/s have to sign the duly stamped locker agreement and locker register in the presence of officer concerned.
@@ -49,17 +50,18 @@ To avail locker facility:
 ## Locker Access
 
 Locker access is given to the customers on completion of Locker agreement.
+
 Steps to access locker are:
 
-* On a working day of the Bank during the specific time notified by the Bank for locker operation.
+1. On a working day of the Bank during the specific time notified by the Bank for locker operation.
 
-* Customer needs to enter the details of operation in the Bank’s records in 
-the form and manner as stipulated by the Bank.
+2. Customer needs to enter the details of operation in the Bank’s records in 
+   the form and manner as stipulated by the Bank.
 
-* Then sign the locker access register which shall be verified by the Bank 
-for having access to the locker.
+3. Then sign the locker access register which shall be verified by the Bank 
+   for having access to the locker.
 
-* Hirer/s needs to provide identity proof, if demanded by the Bank.
+4. Hirer/s needs to provide identity proof, if demanded by the Bank.
 
 ## Locker Key
 
@@ -95,6 +97,7 @@ remaining period shall be refunded.
 ## Breaking open of the Locker
 
 The Bank shall have a right to break open the Locker and deal with its contents.
+
 Locker can be broken if:
 
 * The Termination Notice served to the Customer and the Customer does not surrender or vacate the Locker after 
@@ -110,7 +113,7 @@ or closure of branch where the locker is located, warranting physical relocation
 lockers, a prior notice is given to customers at least three
 months in advance or as per the particular Bank's rules.
 
-* Hirer/s are given a choice to change or close the locker. 
+Hirer/s are given a choice to change or close the locker. 
 
 ## Nomination
 
